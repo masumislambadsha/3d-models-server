@@ -1,0 +1,27 @@
+{
+  "name": "3d-models-hub-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/masumislambadsha/3d-models-hub-server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/masumislambadsha/3d-models-hub-server/issues"
+  },
+  "homepage": "https://github.com/masumislambadsha/3d-models-hub-server#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.6.0",
+    "mongodb": "^6.20.0"
+  }
+}
